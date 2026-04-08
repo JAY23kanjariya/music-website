@@ -15,10 +15,10 @@ export default function Navbar({ className }: { className?: string }) {
                 <MenuItem active={active} setActive={setActive} item="Our Courses">
                     <div className="flex flex-col space-y-4 text-sm">
                         <HoveredLink href="/courses">All Courses</HoveredLink>
-                        <HoveredLink href="#">Basic Music Theory</HoveredLink>
-                        <HoveredLink href="#">Advanced Composition</HoveredLink>
-                        <HoveredLink href="#">Song Writing</HoveredLink>
-                        <HoveredLink href="#">Music Production</HoveredLink>
+                        <HoveredLink href="/upcoming">Basic Music Theory</HoveredLink>
+                        <HoveredLink href="/upcoming">Advanced Composition</HoveredLink>
+                        <HoveredLink href="/upcoming">Song Writing</HoveredLink>
+                        <HoveredLink href="/upcoming">Music Production</HoveredLink>
                     </div>
                 </MenuItem>
                 <Link href={"/contact"}>
