@@ -14,14 +14,14 @@ export default function Navbar({ className }: { className?: string }) {
                 </Link>
                 <MenuItem active={active} setActive={setActive} item="Our Courses">
                     <div className="flex flex-col space-y-4 text-sm">
-                        <HoveredLink href="#">All Courses</HoveredLink>
+                        <HoveredLink href="/courses">All Courses</HoveredLink>
                         <HoveredLink href="#">Basic Music Theory</HoveredLink>
                         <HoveredLink href="#">Advanced Composition</HoveredLink>
                         <HoveredLink href="#">Song Writing</HoveredLink>
                         <HoveredLink href="#">Music Production</HoveredLink>
                     </div>
                 </MenuItem>
-                <Link href={"#"}>
+                <Link href={"/contact"}>
                     <MenuItem active={active} setActive={setActive} item="Contact Us" />
                 </Link>
             </Menu>
